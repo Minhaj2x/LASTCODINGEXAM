@@ -1,0 +1,32 @@
+<h2>Login</h2>
+
+<form (ngSubmit)="login()">
+  <div>
+    <input
+      type="email"
+      placeholder="Email"
+      [(ngModel)]="email"
+      name="email"
+      required
+    />
+  </div>
+
+  <div>
+    <input
+      type="password"
+      placeholder="Password"
+      [(ngModel)]="password"
+      name="password"
+      required
+    />
+  </div>
+
+  <button type="submit">Login</button>
+
+  <p style="color:red" *ngIf="error">{{ error }}</p>
+
+  <p>
+    Don’t have an account?
+    <a routerLink="/register">Register</a>
+  </p>
+</form>
